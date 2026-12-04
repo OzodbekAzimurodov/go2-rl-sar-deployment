@@ -264,6 +264,8 @@ Replace `eth0` with whatever interface name `ip addr` showed.
 
 ### 4.4 Control the Robot
 
+<img width="640" height="360" alt="go2_deploying_RL1 MOV (1)" src="https://github.com/user-attachments/assets/599a6b6f-fba7-4183-ae6f-4191663adbb7" />
+
 **Using the wireless remote controller** (recommended):
 
 | Input | Action |
